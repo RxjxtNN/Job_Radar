@@ -1,15 +1,15 @@
 {
-  "collected": 12083,
-  "removed_non_india": 10192,
-  "removed_non_fresher": 1600,
+  "collected": 12103,
+  "removed_non_india": 10220,
+  "removed_non_fresher": 1592,
   "kept_this_run": 291,
-  "stored": 449,
-  "duplicates": 36,
-  "unique": 413,
-  "tagged": 413,
+  "stored": 460,
+  "duplicates": 33,
+  "unique": 427,
+  "tagged": 427,
   "untagged": 0,
   "llm_not_fresher": 91,
-  "expired": 35,
-  "live": 291,
-  "last_run": "2026-12-08T11:10:48.755990+00:00"
+  "expired": 47,
+  "live": 295,
+  "last_run": "2026-12-09T11:53:17.212163+00:00"
 }
