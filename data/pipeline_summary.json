@@ -1,6 +1,6 @@
 {
-  "collected": 11752,
-  "removed_non_india": 10049,
+  "collected": 11750,
+  "removed_non_india": 10047,
   "removed_non_fresher": 1427,
   "kept_this_run": 276,
   "stored": 545,
@@ -9,7 +9,7 @@
   "tagged": 511,
   "untagged": 0,
   "llm_not_fresher": 114,
-  "expired": 186,
-  "live": 245,
-  "last_run": "2026-12-25T06:44:50.465825+00:00"
+  "expired": 187,
+  "live": 244,
+  "last_run": "2026-12-26T06:28:01.351150+00:00"
 }
